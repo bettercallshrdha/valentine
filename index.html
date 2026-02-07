@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For My Bebb 😚💗</title>
+
+  <style>
+    body {
+      background: #ffb6c1;
+      font-family: 'Arial Black', Impact, sans-serif;
+      text-align: center;
+      padding-top: 70px;
+    }
+
+    .page { display: none; }
+    .show { display: block; }
+
+    h1, h2, p {
+      font-size: 34px;
+      color: #ffd700;
+      text-shadow:
+        -2px -2px 0 #000,
+         2px -2px 0 #000,
+        -2px  2px 0 #000,
+         2px  2px 0 #000;
+      margin: 20px;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 22px;
+      border-radius: 25px;
+      border: none;
+      margin: 12px;
+      cursor: pointer;
+    }
+
+    input {
+      padding: 15px;
+      font-size: 20px;
+      width: 300px;
+      border-radius: 20px;
+      border: none;
+      text-align: center;
+    }
+
+    #noFloat {
+      position: absolute;
+      background: white;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page show" id="p1">
+  <h1>Heyeye bebb umwaa 😚💗</h1>
+  <button onclick="go(2)">Next 💞</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="p2">
+  <h2>Do you really love me 😭?!</h2>
+  <button onclick="go(3)">Yes 😝</button>
+  <button onclick="alert('DONT LIE IK YOU LOVE ME BIA-CH 😤💗'); go(3);">
+    No 💔
+  </button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="p3">
+  <p>I love you so so much bebbb 😚💗</p>
+  <p>Will you be my Valentine 😭💗??</p>
+
+  <button id="noFloat">No 😈</button>
+  <button onclick="go(4)">Yes 😚💖</button>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page" id="p4">
+  <p>
+    hopefully one day u do wat i say on ur kundi 🤭😝  
+    but i still love you even if u dont 😚💗  
+    if u love me like ALOT ALOT then uk uk umwamwa 😭😚  
+    <br><br>
+    i lovee youuu foreverrr 💗💗
+  </p>
+  <button onclick="go(5)">Next 😚</button>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page" id="p5">
+  <p>When will you take me on a date 😭💗</p>
+  <p>And where will we go 😚??</p>
+
+  <input id="dateInput" placeholder="Type here bebb 😝">
+  <br><br>
+  <button onclick="submitText()">Enter 💘</button>
+</div>
+
+<!-- PAGE 6 -->
+<div class="page" id="p6">
+  <h1>
+    THANK YOU BEBEBEBE 😭😚💗  
+    I LOVEEEVEEEVEE YOUUU SOOO MUCHHH  
+    UMWMAAAAA 😝😝💗💗
+  </h1>
+</div>
+
+<script>
+  function go(n) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('show'));
+    document.getElementById('p' + n).classList.add('show');
+  }
+
+  function submitText() {
+    const val = document.getElementById('dateInput').value;
+    if (val.trim() === "") {
+      alert("Type something bebb 😤💗");
+      return;
+    }
+    go(6);
+  }
+
+  const noBtn = document.getElementById("noFloat");
+  noBtn.addEventListener("mouseover", () => {
+    noBtn.style.left = Math.random() * 70 + "vw";
+    noBtn.style.top = Math.random() * 70 + "vh";
+  });
+</script>
+
+</body>
+</html
